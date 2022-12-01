@@ -6,7 +6,7 @@ Welcome to our project wiki!
 
 The CTF consist in a series of vulnerabilities interconnected with each other.
 
-The first one that will be encountered is a `Type Juggling`, proper of php, in the `login.php` page</span>. The back-end use a token to check if a user is an admin; this token, normally, would be set as a cookie (`account_type`) automatically by logging in thanks to the validation from the database in which are stored `username`, `password` and `account_type`.
+The first one that will be encountered is a `Type Juggling`, proper of php, in the <span class="hidden-text"> `login.php` page</span>. The back-end use a token to check if a user is an admin; this token, normally, would be set as a cookie (`account_type`) automatically by logging in thanks to the validation from the database in which are stored `username`, `password` and `account_type`.
 
 <details> 
 <summary>Spoiler first vulnerability</summary>
@@ -30,3 +30,14 @@ The `path traversal` is located in the image of a *golden wall* visible only to 
 <img alt="Golden Wall" src="https://user-images.githubusercontent.com/43884655/205119753-1f287c98-96e0-4af7-ad85-ee05c0bf151a.png">
 
 </details>
+<!--
+<style
+  type="text/css">
+.hidden-text {
+  visibility: hidden;
+}
+.hidden-text:hover {
+  visibility: visible;
+}
+</style>
+-->
