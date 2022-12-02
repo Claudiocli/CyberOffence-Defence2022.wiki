@@ -1,8 +1,4 @@
-Welcome to our project wiki!
-
 # SPOILER
-
-### Website
 
 The CTF consist in a series of vulnerabilities interconnected with each other.
 
@@ -64,3 +60,4 @@ Understood this, it's relatively easy to setup a reverse shell with ngrok and so
 <code>\e7f717ed-d429-4d00-861d-4137d1ef29ab\9709e993-be43-4157-879b-78b647f15ff7\d5418803-972b-45a9-8ac0-07842dc2b607.txt</code>
 </details>
 </details>
+Retrieve the final flag and... it's done! You did it! Congratulations on completing our "ctf"!
