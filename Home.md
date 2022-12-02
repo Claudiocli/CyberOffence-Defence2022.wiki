@@ -26,18 +26,12 @@ The second vulnerability is a `Local File Inclusion` that is exploited by a `pat
 <details>
 <summary>Spoiler second vulnerability</summary>
 The `path traversal` is located in the image of a *golden wall* visible only to an admin user:
-
+<br/>
 <img alt="Golden Wall" src="https://user-images.githubusercontent.com/43884655/205119753-1f287c98-96e0-4af7-ad85-ee05c0bf151a.png">
 
+By altering the path retrieved by this image, the attacker will have to try to retrieve the `flag.txt` located in the root directory, being sure to use the more "linux-ish" `..\` symbols, instead of the more "classic" and Windows flavored `../`.
+
+The path, indeed, will be filtered and it will modified in order to delete the `../` symbols inserted by the user.
+
+_N.B. Depending if PHP is run on Windows, the eventual `\` will be internally converted into `/`; if not the vice versa (`/` into `\`) holds_
 </details>
-<!--
-<style
-  type="text/css">
-.hidden-text {
-  visibility: hidden;
-}
-.hidden-text:hover {
-  visibility: visible;
-}
-</style>
--->
